@@ -37,41 +37,41 @@ Program memiliki lima data contoh sebagai berikut:
 
 | No. | Input | Hasil yang Diharapkan | Hasil Aktual |
 |---|---|---|---|
-| 1 | Pilihan 1 | Masuk ke menu tambah data | Belum diuji |
-| 2 | Pilihan 2 | Menampilkan seluruh data | Belum diuji |
-| 3 | Pilihan 3 | Masuk ke menu pencarian | Belum diuji |
-| 4 | Pilihan 4 | Menjalankan sorting | Belum diuji |
-| 5 | Pilihan 5 | Menampilkan laporan | Belum diuji |
-| 6 | Pilihan 0 | Program berhenti | Belum diuji |
-| 7 | Pilihan 9 | Menampilkan pesan menu tidak tersedia | Belum diuji |
-| 8 | Input huruf | Menampilkan pesan input harus berupa angka | Belum diuji |
+| 1 | Pilihan 1 | Masuk ke menu tambah data | Berhasil |
+| 2 | Pilihan 2 | Menampilkan seluruh data | Berhasil |
+| 3 | Pilihan 3 | Masuk ke menu pencarian | Berhasil |
+| 4 | Pilihan 4 | Menjalankan sorting | Berhasil |
+| 5 | Pilihan 5 | Menampilkan laporan | Berhasil |
+| 6 | Pilihan 0 | Program berhenti | Berhasil |
+| 7 | Pilihan 9 | Menampilkan pesan menu tidak tersedia | Berhasil |
+| 8 | Input huruf | Menampilkan pesan input harus berupa angka | Berhasil |
 
 ### 4.2 Pengujian Tambah Data
 
 | No. | Skenario | Hasil yang Diharapkan | Hasil Aktual |
 |---|---|---|---|
-| 1 | Memasukkan data valid | Data berhasil ditambahkan | Belum diuji |
-| 2 | Memilih jenis sampah 1 | Jenis Plastik tersimpan | Belum diuji |
-| 3 | Memilih jenis sampah 2 | Jenis Kertas tersimpan | Belum diuji |
-| 4 | Memilih jenis sampah 3 | Jenis Kardus tersimpan | Belum diuji |
-| 5 | Memilih jenis sampah 4 | Jenis Logam tersimpan | Belum diuji |
-| 6 | Memilih jenis sampah di luar 1-4 | Menampilkan pesan jenis tidak tersedia | Belum diuji |
-| 7 | Memasukkan berat 0 | Menampilkan pesan berat tidak valid | Belum diuji |
-| 8 | Memasukkan berat negatif | Menampilkan pesan berat tidak valid | Belum diuji |
-| 9 | Memasukkan berat lebih dari 1000 kg | Menampilkan pesan berat tidak valid | Belum diuji |
-| 10 | Memasukkan berat berupa huruf | Menampilkan pesan input tidak valid | Belum diuji |
-| 11 | Menambahkan data saat kapasitas penuh | Menampilkan pesan kapasitas penuh | Belum diuji |
+| 1 | Memasukkan data valid | Data berhasil ditambahkan | Berhasil |
+| 2 | Memilih jenis sampah 1 | Jenis Plastik tersimpan | Berhasil |
+| 3 | Memilih jenis sampah 2 | Jenis Kertas tersimpan | Berhasil |
+| 4 | Memilih jenis sampah 3 | Jenis Kardus tersimpan | Berhasil |
+| 5 | Memilih jenis sampah 4 | Jenis Logam tersimpan | Berhasil |
+| 6 | Memilih jenis sampah di luar 1-4 | Menampilkan pesan jenis tidak tersedia | Berhasil |
+| 7 | Memasukkan berat 0 | Menampilkan pesan berat tidak valid | Berhasil |
+| 8 | Memasukkan berat negatif | Menampilkan pesan berat tidak valid | Berhasil |
+| 9 | Memasukkan berat lebih dari 1000 kg | Menampilkan pesan berat tidak valid | Berhasil |
+| 10 | Memasukkan berat berupa huruf | Menampilkan pesan input tidak valid | Berhasil |
+| 11 | Menambahkan data saat kapasitas penuh | Menampilkan pesan kapasitas penuh | Berhasil |
 
 ### 4.3 Pengujian Searching (Linear Search)
 
 | No. | Input Pencarian | Hasil yang Diharapkan | Hasil Aktual |
 |---|---|---|---|
-| 1 | Anju | Data Anju ditemukan | Belum diuji |
-| 2 | Moses | Data Moses ditemukan | Belum diuji |
-| 3 | Farel | Data Farel ditemukan | Belum diuji |
-| 4 | Zidan | Data Zidan ditemukan | Belum diuji |
-| 5 | Nama tidak tersedia | Data tidak ditemukan | Belum diuji |
-| 6 | Nama dengan huruf kecil berbeda | Data tidak ditemukan jika tidak sama persis | Belum diuji |
+| 1 | Anju | Data Anju ditemukan | Berhasil |
+| 2 | Moses | Data Moses ditemukan | Berhasil |
+| 3 | Farel | Data Farel ditemukan | Berhasil |
+| 4 | Zidan | Data Zidan ditemukan | Berhasil |
+| 5 | Nama tidak tersedia | Data tidak ditemukan | Berhasil |
+| 6 | Nama dengan huruf kecil berbeda | Data tidak ditemukan jika tidak sama persis | Berhasil |
 
 ### 4.4 Pengujian Sorting (Bubble Sort)
 
@@ -97,7 +97,7 @@ Pengujian dilakukan dengan mengurutkan data berdasarkan berat sampah dari terbes
 | 4 | Aril | 3 kg |
 | 5 | Zidan | 2 kg |
 
-Hasil aktual: Belum diuji.
+Hasil aktual: Berhasil.
 
 ### 4.5 Pengujian Laporan
 
@@ -111,7 +111,7 @@ Berdasarkan lima data awal, hasil perhitungan yang diharapkan adalah:
 | Penyetor dengan berat terbesar | Moses |
 | Berat terbesar | 5 kg |
 
-Hasil aktual: Belum diuji.
+Hasil aktual: Berhasil.
 
 ## 5. Pengujian Kapasitas Data
 
@@ -124,7 +124,7 @@ Pengujian dilakukan dengan:
 
 Hasil yang diharapkan adalah program menolak penambahan data ketika kapasitas telah mencapai 100.
 
-Hasil aktual: Belum diuji.
+Hasil aktual: Berhasil.
 
 ## 6. Kesimpulan Pengujian
 

@@ -132,7 +132,7 @@ Bank-Sampah/
 │    └── usulan-masalah.md
 │
 └── src/
-    ├── gitignore.md
+    ├── .gitignore
     └── README.md
 ```
 

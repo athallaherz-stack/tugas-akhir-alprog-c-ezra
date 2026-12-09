@@ -13,16 +13,13 @@ Beberapa penggunaan AI dalam proyek ini meliputi:
 ### 2.1 Perencanaan Program
 
 AI digunakan untuk membantu:
-- Menentukan ide dan tujuan program bank sampah.
 - Mengidentifikasi permasalahan yang ingin diselesaikan.
-- Menentukan fitur yang dibutuhkan.
 - Menyusun rencana data program.
 
 ### 2.2 Pembuatan Algoritma
 
 AI digunakan untuk membantu menyusun:
 - Pseudocode program.
-- Flowchart sistem.
 - Algoritma Linear Search.
 - Algoritma Bubble Sort.
 
@@ -31,33 +28,30 @@ AI digunakan untuk membantu menyusun:
 AI digunakan sebagai pendamping dalam memahami dan menyusun kode bahasa C, terutama pada bagian:
 
 - Penggunaan struct dan array.
-- Pembuatan fungsi.
-- Penggunaan percabangan dan perulangan.
+- Penggunaan percabangan.
 - Pengolahan teks tanpa library string.h.
-- Proses pencarian dan pengurutan data.
 
 ### 2.4 Dokumentasi
 
 AI digunakan untuk membantu menyusun dokumentasi proyek dalam format Markdown, meliputi:
 
 - usulan-masalah.md
-- pseudocode.md
-- flowchart.md
 - laporan.md
 - penggunaan-ai.md
 - pengujian.md
+- catatan-proses.md
 
 ## 3. Contoh Prompt yang Digunakan
 
 Berikut beberapa contoh instruksi yang digunakan ketika memanfaatkan AI:
 
-1. Buatkan program bank sampah menggunakan bahasa C.
-2. Buatkan pseudocode berdasarkan kode program bank sampah.
-3. Buatkan flowchart dari program bank sampah menggunakan Mermaid.
-4. Jelaskan penggunaan Linear Search dan Bubble Sort dalam program.
-5. Buatkan dokumentasi proyek dalam format Markdown.
-6. Perbaiki kode tanpa menggunakan library string.h.
-7. Buatkan skenario pengujian untuk program bank sampah.
+1. Berikan Referensi ide sistem yang bermanfaat bagi masyarakat
+2. Apakah Sistem Pendataan dan Analisis Bank Sampah dapat dibuat sesuai dengan ketentuan Modul yang saya bagikan
+3. Apa yang salah dengan kodingan yang saya buat
+4. Perbaiki kode tanpa menggunakan library string.h.
+5. Jelaskan penggunaan Linear Search dan Bubble Sort dalam program.
+6. Buatkan dokumentasi proyek dalam format Markdown.
+
 
 ## 4. Verifikasi Hasil AI
 

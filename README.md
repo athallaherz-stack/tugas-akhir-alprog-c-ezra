@@ -78,7 +78,7 @@ Pengolahan teks dilakukan menggunakan fungsi buatan sendiri tanpa menggunakan `s
 
 - Bahasa pemrograman: C
 - Compiler: GCC atau compiler C lainnya.
-- Platform: Terminal / Command Prompt.
+- Platform: VS Code.
 - Penyimpanan data: Array of Struct.
 
 ## 🚀 Cara Menjalankan Program
@@ -86,35 +86,19 @@ Pengolahan teks dilakukan menggunakan fungsi buatan sendiri tanpa menggunakan `s
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/USERNAME/REPOSITORY.git
+git clone https://github.com/athallaherz-stack/tugas-akhir-alprog-ezra.git
 ```
-
-Ganti `USERNAME` dan `REPOSITORY` sesuai alamat repository GitHub.
 
 ### 2. Masuk ke Folder Proyek
 
 ```bash
-cd REPOSITORY
+cd tugas-akhir-alprog-ezra
 ```
 
 ### 3. Kompilasi Program
 
 ```bash
 gcc main.c -o bank_sampah
-```
-
-### 4. Jalankan Program
-
-Untuk Windows:
-
-```bash
-bank_sampah.exe
-```
-
-Untuk Linux:
-
-```bash
-./bank_sampah
 ```
 
 ## 📊 Data Awal Program
@@ -136,14 +120,20 @@ Kapasitas penyimpanan maksimal adalah 100 data penyetoran.
 ```text
 Bank-Sampah/
 │
-├── main.c
-│
-├── README.md
+└── data/
+│    └── contoh-data.txt
 │
 └── docs/
-    ├── usulan-masalah.md
-    ├── pseudocode.md
-    └── flowchart.md
+│    ├── catatan-proses.md
+│    ├── laporan.md
+│    ├── penggunaan-ai.md
+│    ├── pengujian.md
+│    ├── rancangan.md
+│    └── usulan-masalah.md
+│
+└── src/
+    ├── gitignore.md
+    └── README.md
 ```
 
 ## ⚠️ Batasan Program

@@ -136,13 +136,3 @@ Sistem Pendataan dan Analisis Bank Sampah merupakan program sederhana yang dibua
 Program ini menerapkan konsep dasar pemrograman C seperti variabel, array, struct, fungsi, percabangan, dan perulangan. Selain itu, program menerapkan algoritma Linear Search dan Bubble Sort.
 
 Program ini diharapkan dapat menjadi solusi sederhana untuk membantu proses pendataan dan analisis bank sampah di lingkungan masyarakat.
-
-## 8. Pengembangan Selanjutnya
-
-Beberapa pengembangan yang dapat dilakukan adalah:
-
-1. Menambahkan fitur penyimpanan data permanen.
-2. Menambahkan fitur menghapus dan mengubah data.
-3. Menambahkan pencarian berdasarkan ID.
-4. Menambahkan laporan berdasarkan jenis sampah.
-5. Mengembangkan program menjadi aplikasi dengan tampilan grafis.

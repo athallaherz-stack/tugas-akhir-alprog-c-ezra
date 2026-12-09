@@ -19,8 +19,6 @@ Berdasarkan permasalahan yang diidentifikasi, kegiatan pengelolaan bank sampah m
 
 Pengurus membutuhkan cara yang lebih praktis untuk melihat data penyetoran, mencari nama warga, serta mengetahui jumlah sampah yang telah dikumpulkan. Program ini dirancang berdasarkan kebutuhan tersebut.
 
-Bukti pengamatan atau wawancara dengan pengurus bank sampah akan dilampirkan sebagai pendukung analisis masalah.
-
 ### 4. Solusi dan Manfaat
 
 Solusi yang ditawarkan adalah membuat Sistem Pendataan dan Analisis Bank Sampah menggunakan bahasa pemrograman C berbasis terminal.

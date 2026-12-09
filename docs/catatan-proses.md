@@ -25,7 +25,7 @@ Jenis sampah yang digunakan dalam program terdiri dari plastik, kertas, kardus, 
 
 3. Tahap Perancangan Program
 
-Setelah melakukan analisis masalah, dibuat rancangan program yang terdiri dari pseudocode, flowchart, dan struktur data.
+Setelah melakukan analisis masalah, dibuat rancangan program yang terdiri dari pseudocode, dan struktur data.
 
 Struktur data menggunakan struct BankSampah dengan atribut:
 

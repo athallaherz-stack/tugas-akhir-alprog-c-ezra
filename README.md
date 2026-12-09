@@ -154,6 +154,10 @@ Bank-Sampah/
 
 **Bahasa Pemrograman:** C
 
+## Video Presentasi
+
+Link Video Presentasi : https://youtu.be/vCO9n8YkaVo?si=gDxG5ezKYihjRfIe
+
 ## 📝 Penutup
 
 Melalui proyek ini, diharapkan proses pendataan dan pengelolaan bank sampah dapat dilakukan dengan lebih mudah dan terstruktur.

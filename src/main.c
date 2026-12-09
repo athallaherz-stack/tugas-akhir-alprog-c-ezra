@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 
-// Struktur data bank sampah
+// Struct
 struct BankSampah {
     int id;
     char nama[50];
@@ -14,7 +14,7 @@ struct BankSampah {
 struct BankSampah data[100];
 int jumlah = 0;
 
-// Fungsi menyalin teks tanpa string.h
+
 void salinTeks(char tujuan[], const char sumber[]) {
     int i = 0;
 
@@ -26,7 +26,7 @@ void salinTeks(char tujuan[], const char sumber[]) {
     tujuan[i] = '\0';
 }
 
-// Fungsi membandingkan teks tanpa strcmp
+
 int bandingTeks(char teks1[], char teks2[]) {
     int i = 0;
 
@@ -44,14 +44,14 @@ int bandingTeks(char teks1[], char teks2[]) {
     return 0;
 }
 
-// Membersihkan input
+
 void bersihkanInput() {
     int c;
 
     while ((c = getchar()) != '\n' && c != EOF);
 }
 
-// Menghitung harga sampah
+
 int hitungHarga(int pilihan) {
     switch (pilihan) {
         case 1: return 2000;
@@ -62,7 +62,7 @@ int hitungHarga(int pilihan) {
     }
 }
 
-// Memasukkan data contoh
+//data contoh
 void dataContoh() {
     struct BankSampah contoh[5] = {
         {1, "Anju", "Plastik", 3, 2000, 6000},
@@ -162,7 +162,7 @@ void tambahData() {
     jumlah++;
 }
 
-// Menampilkan seluruh data
+
 void tampilData() {
     int i;
 
@@ -186,7 +186,7 @@ void tampilData() {
     }
 }
 
-// Mencari data warga menggunakan Linear Search
+//Linear Search
 void cariData() {
     char cari[50];
     int i;
@@ -220,7 +220,7 @@ void cariData() {
     }
 }
 
-// Mengurutkan data menggunakan Bubble Sort
+//Bubble Sort
 void sortingData() {
     struct BankSampah sementara;
     int i, j;
